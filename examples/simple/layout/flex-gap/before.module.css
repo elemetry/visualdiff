@@ -1,0 +1,37 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.row {
+  position: absolute;
+  left: 40px;
+  top: 100px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.boxA,
+.boxB,
+.boxC {
+  width: 80px;
+  height: 60px;
+  flex: 0 0 80px;
+}
+
+.boxA {
+  background: #1d4ed8;
+}
+
+.boxB {
+  background: #0369a1;
+}
+
+.boxC {
+  background: #0f766e;
+}

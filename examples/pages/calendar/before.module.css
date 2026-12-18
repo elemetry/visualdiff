@@ -1,0 +1,314 @@
+.stage {
+  position: relative;
+  width: 1280px;
+  height: 800px;
+  overflow: hidden;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: system-ui, sans-serif;
+}
+
+.stage * {
+  box-sizing: border-box;
+}
+
+.sheet {
+  position: absolute;
+  left: 256px;
+  top: 56px;
+  width: 1024px;
+  height: 744px;
+  background: #fff;
+}
+
+.todayHead {
+  position: absolute;
+  left: 705px;
+  top: 56px;
+  z-index: 1;
+  width: 191px;
+  height: 56px;
+  background: #eff6ff;
+}
+
+.divider {
+  position: absolute;
+  left: 255px;
+  top: 56px;
+  z-index: 2;
+  width: 1px;
+  height: 744px;
+  background: #e2e8f0;
+}
+
+.vline {
+  position: absolute;
+  top: 56px;
+  z-index: 2;
+  width: 1px;
+  height: 744px;
+  background: #e2e8f0;
+}
+
+.hline {
+  position: absolute;
+  left: 256px;
+  z-index: 2;
+  width: 1024px;
+  height: 1px;
+  background: #e2e8f0;
+}
+
+.hour {
+  position: absolute;
+  left: 256px;
+  z-index: 3;
+  width: 60px;
+  height: 16px;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 16px;
+  text-align: right;
+}
+
+.dayHead {
+  position: absolute;
+  top: 62px;
+  z-index: 3;
+  width: 192px;
+  text-align: center;
+}
+
+.dow,
+.dowToday {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 14px;
+  text-transform: uppercase;
+}
+
+.dow {
+  color: #64748b;
+}
+
+.dowToday {
+  color: #1d4ed8;
+}
+
+.dateNum,
+.dateToday {
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin: 2px auto 0;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.dateNum {
+  color: #0f172a;
+}
+
+.dateToday {
+  background: #2563eb;
+  color: #fff;
+}
+
+.review,
+.interview,
+.lunch,
+.ship {
+  position: absolute;
+  z-index: 4;
+  width: 176px;
+  border-radius: 8px;
+  padding: 8px 12px 8px 24px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.review {
+  top: 180px;
+  left: 520px;
+  height: 160px;
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.interview {
+  top: 252px;
+  left: 712px;
+  height: 112px;
+  background: #fde68a;
+  color: #78350f;
+}
+
+.lunch {
+  top: 388px;
+  left: 904px;
+  height: 52px;
+  background: #fed7aa;
+  color: #9a3412;
+}
+
+.ship {
+  top: 524px;
+  left: 1096px;
+  height: 120px;
+  background: #ddd6fe;
+  color: #5b21b6;
+}
+
+.now {
+  display: none;
+}
+
+.sidebar {
+  position: absolute;
+  top: 56px;
+  left: 0;
+  z-index: 3;
+  width: 255px;
+  height: 744px;
+  padding: 16px 16px 16px 20px;
+  background: #f8fafc;
+}
+
+.sideMonth {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 20px;
+}
+
+.miniDow,
+.miniGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 28px);
+  gap: 2px;
+}
+
+.miniDow {
+  margin-bottom: 4px;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  text-align: center;
+}
+
+.miniGrid {
+  color: #334155;
+  font-size: 12px;
+  line-height: 28px;
+  text-align: center;
+}
+
+.miniGrid span {
+  height: 28px;
+  border-radius: 14px;
+}
+
+.miniIn {
+  background: #eff6ff;
+}
+
+.miniToday {
+  background: #2563eb;
+  color: #fff;
+  font-weight: 650;
+}
+
+.calHeading {
+  margin: 22px 0 10px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.calRow {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  font-size: 13px;
+  line-height: 28px;
+}
+
+.calDot {
+  width: 12px;
+  height: 12px;
+  margin-right: 10px;
+  border-radius: 3px;
+}
+
+.dotWork {
+  background: #2563eb;
+}
+
+.dotPersonal {
+  background: #16a34a;
+}
+
+.dotTeam {
+  background: #db2777;
+}
+
+.topToday,
+.chevron {
+  position: absolute;
+  top: 12px;
+  z-index: 4;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: none;
+  color: #0f172a;
+  font-family: system-ui, sans-serif;
+  cursor: default;
+  appearance: none;
+}
+
+.topToday {
+  left: 16px;
+  width: 72px;
+  height: 32px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.chevron {
+  left: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+
+.chevronNext {
+  left: 140px;
+}
+
+.month {
+  position: absolute;
+  top: 14px;
+  left: 188px;
+  z-index: 4;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 650;
+  line-height: 28px;
+}

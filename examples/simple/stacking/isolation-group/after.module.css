@@ -1,0 +1,39 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.parent {
+  position: absolute;
+  left: 80px;
+  top: 80px;
+  width: 180px;
+  height: 140px;
+  overflow: visible;
+  z-index: auto;
+  isolation: isolate;
+}
+
+.badge {
+  position: absolute;
+  left: 120px;
+  top: 40px;
+  width: 80px;
+  height: 80px;
+  background: #7c3aed;
+  z-index: 5;
+}
+
+.sibling {
+  position: absolute;
+  left: 200px;
+  top: 120px;
+  width: 80px;
+  height: 80px;
+  background: #ea580c;
+  z-index: 1;
+}

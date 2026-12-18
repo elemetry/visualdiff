@@ -1,0 +1,17 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.wash {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 640px;
+  height: 360px;
+  background: radial-gradient(circle at 420px 220px, #93c5fd 0 70px, #1e3a8a 71px);
+}

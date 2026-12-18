@@ -1,0 +1,66 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  position: absolute;
+  width: 120px;
+  height: 90px;
+  border-radius: 18px;
+  opacity: 0.55;
+  transform: none;
+  box-shadow: none;
+}
+
+.c1 {
+  left: 40px;
+  top: 40px;
+  background: #2563eb;
+}
+
+.c2 {
+  left: 68px;
+  top: 58px;
+  background: #7c3aed;
+}
+
+.c3 {
+  left: 96px;
+  top: 76px;
+  background: #db2777;
+}
+
+.c4 {
+  left: 124px;
+  top: 94px;
+  background: #ea580c;
+}
+
+.c5 {
+  left: 152px;
+  top: 112px;
+  background: #16a34a;
+}
+
+.c6 {
+  left: 180px;
+  top: 130px;
+  background: #0891b2;
+}
+
+.c7 {
+  left: 208px;
+  top: 148px;
+  background: #4f46e5;
+}
+
+.c8 {
+  left: 236px;
+  top: 166px;
+  background: #b45309;
+}

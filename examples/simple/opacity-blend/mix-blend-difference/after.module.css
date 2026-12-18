@@ -1,0 +1,28 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.a,
+.b {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+}
+
+.a {
+  left: 80px;
+  top: 80px;
+  background: #4040c0;
+}
+
+.b {
+  left: 140px;
+  top: 120px;
+  background: #c04040;
+  mix-blend-mode: difference;
+}

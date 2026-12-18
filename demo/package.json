@@ -1,0 +1,13 @@
+{
+  "name": "visualdiff-demo",
+  "private": true,
+  "type": "module",
+  "description": "HTML demo that installs the published @elemetry/visualdiff package.",
+  "scripts": {
+    "start": "node generate.mjs && node serve.mjs"
+  },
+  "dependencies": {
+    "@elemetry/visualdiff": "0.1.0",
+    "pngjs": "^7.0.0"
+  }
+}

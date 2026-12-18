@@ -1,0 +1,38 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.kpi {
+  position: absolute;
+  left: 16px;
+  top: 64px;
+  width: 180px;
+  height: 96px;
+  box-sizing: border-box;
+  padding-top: 14px;
+  padding-left: 90px;
+  background: #16a34a;
+  transform: translate(10px, 0);
+  box-shadow: 0 12px 0 #14532d;
+}
+
+.value {
+  margin: 0;
+  font-size: 28px;
+  line-height: 28px;
+  font-weight: 700;
+  color: #ecfccb;
+}
+
+.caption {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 14px;
+  color: #dcfce7;
+  white-space: nowrap;
+}

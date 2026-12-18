@@ -1,0 +1,35 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  position: absolute;
+  left: 40px;
+  top: 80px;
+  width: 400px;
+  height: 160px;
+  background: #dbe4f0;
+}
+
+.spark {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 400px;
+  height: 160px;
+  display: block;
+}
+
+.rule {
+  position: absolute;
+  left: 60px;
+  top: 120px;
+  width: 80px;
+  height: 1px;
+  background: #0f172a;
+}

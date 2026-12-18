@@ -1,0 +1,26 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #f4f1ea;
+  font-family: system-ui, sans-serif;
+}
+
+.ruleTop,
+.ruleBottom {
+  position: absolute;
+  left: 24px;
+  height: 1px;
+  background: #44403c;
+}
+
+.ruleTop {
+  top: 16px;
+  width: 360px;
+}
+
+.ruleBottom {
+  top: 180px;
+  width: 420px;
+}

@@ -1,0 +1,42 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.row1,
+.row2,
+.row3,
+.row4 {
+  position: absolute;
+  left: 40px;
+  width: 360px;
+  height: 36px;
+  box-sizing: border-box;
+  padding-left: 140px;
+  background: #f8fafc;
+  line-height: 36px;
+  font-size: 14px;
+  color: #0f172a;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.row1 {
+  top: 40px;
+}
+
+.row2 {
+  top: 76px;
+}
+
+.row3 {
+  top: 112px;
+}
+
+.row4 {
+  top: 148px;
+}

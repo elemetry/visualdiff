@@ -1,0 +1,72 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.cell {
+  position: absolute;
+  width: 80px;
+  height: 36px;
+  box-sizing: border-box;
+  padding-left: 18px;
+  background: #f8fafc;
+  line-height: 36px;
+  font-size: 13px;
+  color: #334155;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.c1 {
+  left: 40px;
+}
+
+.c2 {
+  left: 120px;
+}
+
+.c3 {
+  left: 200px;
+}
+
+.r1 {
+  top: 40px;
+}
+
+.r2 {
+  top: 76px;
+}
+
+.r3 {
+  top: 112px;
+}
+
+.hRule {
+  position: absolute;
+  left: 40px;
+  top: 100px;
+  width: 360px;
+  height: 1px;
+  background: #0f172a;
+}
+
+.vRule1,
+.vRule2 {
+  position: absolute;
+  top: 40px;
+  width: 1px;
+  height: 108px;
+  background: #0f172a;
+}
+
+.vRule1 {
+  left: 120px;
+}
+
+.vRule2 {
+  left: 200px;
+}

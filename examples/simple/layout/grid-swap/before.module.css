@@ -1,0 +1,33 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.grid {
+  position: absolute;
+  left: 40px;
+  top: 40px;
+  display: grid;
+  grid-template-columns: 140px 140px;
+  grid-template-rows: 120px;
+}
+
+.cellA,
+.cellB {
+  padding: 8px 12px;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.cellA {
+  background: #1d4ed8;
+}
+
+.cellB {
+  background: #b45309;
+}

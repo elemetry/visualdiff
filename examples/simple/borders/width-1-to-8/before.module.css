@@ -1,0 +1,21 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.box {
+  position: absolute;
+  left: 100px;
+  top: 80px;
+  width: 160px;
+  height: 100px;
+  box-sizing: border-box;
+  background: #f8fafc;
+  border-style: solid;
+  border-color: #6d28d9;
+  border-width: 1px;
+}

@@ -1,0 +1,26 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.h {
+  position: absolute;
+  left: 0;
+  top: 180px;
+  width: 640px;
+  height: 1px;
+  background: #111827;
+}
+
+.v {
+  position: absolute;
+  left: 320px;
+  top: 0;
+  width: 1px;
+  height: 360px;
+  background: #111827;
+}

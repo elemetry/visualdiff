@@ -1,0 +1,26 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.column {
+  position: absolute;
+  left: 80px;
+  top: 60px;
+  width: 200px;
+}
+
+.card1 {
+  height: 100px;
+  background: #7c3aed;
+}
+
+.card2 {
+  height: 80px;
+  background: #ea580c;
+  margin-top: -50px;
+}

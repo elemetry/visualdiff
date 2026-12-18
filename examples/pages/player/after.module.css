@@ -1,0 +1,449 @@
+.stage {
+  position: relative;
+  width: 1280px;
+  height: 800px;
+  margin: 0;
+  overflow: hidden;
+  background: #0b0b10;
+  color: #f8fafc;
+  font-family: system-ui, sans-serif;
+}
+
+.library,
+.main,
+.queue {
+  position: absolute;
+  top: 20px;
+  height: 760px;
+  overflow: hidden;
+  background: #101014;
+  border-radius: 16px;
+}
+
+.library {
+  left: 20px;
+  width: 260px;
+}
+
+.main {
+  left: 296px;
+  width: 664px;
+}
+
+.queue {
+  left: 976px;
+  width: 284px;
+}
+
+.brand {
+  position: absolute;
+  left: 24px;
+  top: 24px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: -0.3px;
+}
+
+.rule {
+  position: absolute;
+  left: 20px;
+  top: 64px;
+  width: 220px;
+  height: 1px;
+  background: #27272a;
+}
+
+.nav {
+  position: absolute;
+  left: 12px;
+  width: 236px;
+  height: 40px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 12px;
+  border-radius: 8px;
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.navOn {
+  background: #1f1f27;
+  color: #f8fafc;
+}
+
+.home {
+  top: 80px;
+}
+
+.search {
+  top: 128px;
+}
+
+.section {
+  position: absolute;
+  left: 24px;
+  top: 184px;
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.album {
+  position: absolute;
+  left: 12px;
+  width: 236px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.swatch {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border-radius: 8px;
+}
+
+.rose {
+  background: #be123c;
+}
+
+.blue {
+  background: #1d4ed8;
+}
+
+.amber {
+  background: #b45309;
+}
+
+.teal {
+  background: #0f766e;
+}
+
+.violet {
+  background: #6d28d9;
+}
+
+.slate {
+  background: #475569;
+}
+
+.albumName {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #f8fafc;
+}
+
+.albumArtist {
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #94a3b8;
+}
+
+.profile {
+  position: absolute;
+  left: 12px;
+  top: 688px;
+  width: 236px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: #be123c;
+  color: #fff1f2;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.kicker {
+  position: absolute;
+  left: 192px;
+  top: 28px;
+  width: 280px;
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 1.4px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.cover {
+  position: absolute;
+  left: 192px;
+  top: 64px;
+  width: 280px;
+  height: 280px;
+  border-radius: 20px;
+  background: #be123c;
+}
+
+.note {
+  position: absolute;
+  left: 92px;
+  top: 80px;
+  width: 96px;
+  height: 120px;
+  display: block;
+}
+
+.title {
+  position: absolute;
+  left: 112px;
+  top: 364px;
+  width: 440px;
+  margin: 0;
+  color: #f8fafc;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.4px;
+  text-align: center;
+}
+
+.artist {
+  position: absolute;
+  left: 112px;
+  top: 404px;
+  width: 440px;
+  margin: 0;
+  color: #94a3b8;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  text-align: center;
+}
+
+.track {
+  position: absolute;
+  left: 112px;
+  top: 452px;
+  width: 440px;
+  height: 4px;
+  background: #3f3f46;
+}
+
+.played {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 166px;
+  height: 4px;
+  background: #22c55e;
+}
+
+.times {
+  position: absolute;
+  left: 112px;
+  top: 464px;
+  width: 440px;
+  height: 16px;
+  display: flex;
+  justify-content: space-between;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.elapsed {
+  color: #f8fafc;
+}
+
+.skip,
+.play {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  appearance: none;
+  font-family: inherit;
+}
+
+.skip {
+  position: absolute;
+  top: 518px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 22px;
+  background: #1c1c24;
+}
+
+.prev {
+  left: 228px;
+}
+
+.next {
+  left: 392px;
+}
+
+.play {
+  position: absolute;
+  left: 288px;
+  top: 512px;
+  width: 88px;
+  height: 56px;
+  border-radius: 12px;
+  background: #22c55e;
+}
+
+.playIcon {
+  position: absolute;
+  left: 56px;
+  top: 19px;
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.volume {
+  position: absolute;
+  left: 112px;
+  top: 612px;
+  width: 440px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.volumeTrack {
+  position: relative;
+  width: 180px;
+  height: 4px;
+  background: #3f3f46;
+}
+
+.volumeFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 110px;
+  height: 4px;
+  background: #f8fafc;
+}
+
+.device {
+  position: absolute;
+  left: 112px;
+  top: 656px;
+  width: 440px;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 18px;
+  text-align: center;
+}
+
+.queueTitle {
+  position: absolute;
+  left: 20px;
+  top: 24px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.queueMeta {
+  position: absolute;
+  left: 20px;
+  top: 52px;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.row {
+  position: absolute;
+  left: 16px;
+  width: 252px;
+  height: 64px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border-radius: 10px;
+}
+
+.now {
+  background: #052e16;
+}
+
+.mark {
+  width: 18px;
+  flex: none;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 16px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.rowBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.rowTitle {
+  overflow: hidden;
+  color: #f8fafc;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 18px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.rowArtist {
+  overflow: hidden;
+  margin-top: 2px;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 16px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.rowTime {
+  flex: none;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.autoplay {
+  position: absolute;
+  left: 20px;
+  top: 700px;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 18px;
+}

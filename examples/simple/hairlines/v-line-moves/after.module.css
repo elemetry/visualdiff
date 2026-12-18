@@ -1,0 +1,17 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.bar {
+  position: absolute;
+  left: 210px;
+  top: 40px;
+  width: 8px;
+  height: 240px;
+  background: #111827;
+}

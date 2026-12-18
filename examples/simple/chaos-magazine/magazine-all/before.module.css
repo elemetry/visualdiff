@@ -1,0 +1,94 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #f4f1ea;
+  font-family: system-ui, sans-serif;
+}
+
+.ruleTop,
+.ruleBottom {
+  position: absolute;
+  left: 24px;
+  height: 1px;
+  background: #44403c;
+}
+
+.ruleTop {
+  top: 16px;
+  width: 360px;
+}
+
+.ruleBottom {
+  top: 250px;
+  width: 200px;
+}
+
+.column {
+  position: absolute;
+  left: 24px;
+  top: 24px;
+  width: 280px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: #292524;
+}
+
+.drop {
+  float: left;
+  margin: 0 8px 0 0;
+  font-size: 42px;
+  line-height: 0.8;
+  color: #7c2d12;
+}
+
+.quote {
+  position: absolute;
+  left: 320px;
+  top: 48px;
+  box-sizing: border-box;
+  width: 180px;
+  height: 120px;
+  margin: 0;
+  padding: 68px 16px 12px;
+  background: #fff7ed;
+}
+
+.wash {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 80px;
+  background: transparent;
+}
+
+.quoteText {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: 14px;
+  line-height: 18px;
+  color: #44403c;
+}
+
+.figure {
+  position: absolute;
+  left: 320px;
+  top: 190px;
+  width: 180px;
+  height: 100px;
+  background: #44403c;
+}
+
+.shade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 100px;
+  background: linear-gradient(#7c3aed, transparent);
+  opacity: 0.15;
+}

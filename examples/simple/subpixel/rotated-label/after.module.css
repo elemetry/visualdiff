@@ -1,0 +1,27 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.label {
+  position: absolute;
+  left: 80px;
+  top: 80px;
+  font-size: 42px;
+  color: #4c1d95;
+  transform-origin: left center;
+  transform: rotate(12deg);
+}
+
+.square {
+  position: absolute;
+  left: 400px;
+  top: 200px;
+  width: 70px;
+  height: 70px;
+  background: #6d28d9;
+}

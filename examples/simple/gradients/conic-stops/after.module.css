@@ -1,0 +1,17 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.block {
+  position: absolute;
+  left: 40px;
+  top: 40px;
+  width: 240px;
+  height: 240px;
+  background: conic-gradient(from 180deg, #14532d 0 180deg, #86efac 180deg 360deg);
+}

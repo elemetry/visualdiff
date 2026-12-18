@@ -1,0 +1,17 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.block {
+  position: absolute;
+  left: 40px;
+  top: 40px;
+  width: 400px;
+  height: 200px;
+  background: repeating-linear-gradient(90deg, #dbeafe 0 10px, #1e3a8a 10px 20px);
+}

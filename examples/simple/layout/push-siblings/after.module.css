@@ -1,0 +1,30 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.column {
+  position: absolute;
+  left: 80px;
+  top: 40px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.block1 {
+  background: #1d4ed8;
+  height: 140px;
+  flex: 0 0 140px;
+}
+
+.block2 {
+  background: #0f766e;
+  height: 60px;
+  flex: 0 0 60px;
+}

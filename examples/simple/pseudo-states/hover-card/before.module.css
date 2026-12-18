@@ -1,0 +1,19 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  position: absolute;
+  left: 80px;
+  top: 80px;
+  width: 200px;
+  height: 120px;
+  background: #1e293b;
+  box-shadow: none;
+  transform: none;
+}

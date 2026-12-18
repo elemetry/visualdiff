@@ -1,0 +1,19 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.box {
+  position: absolute;
+  left: 200px;
+  top: 120px;
+  width: 100px;
+  height: 100px;
+  background: #0369a1;
+  transform-origin: center center;
+  transform: none;
+}

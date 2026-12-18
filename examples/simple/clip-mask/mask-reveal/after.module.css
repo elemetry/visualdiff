@@ -1,0 +1,23 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #e4e4ea;
+  font-family: system-ui, sans-serif;
+}
+
+.block {
+  position: absolute;
+  left: 80px;
+  top: 80px;
+  width: 240px;
+  height: 160px;
+  background: #7c3aed;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0 50%, #000 50%);
+  mask-image: linear-gradient(90deg, transparent 0 50%, #000 50%);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}

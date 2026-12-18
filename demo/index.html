@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>visualdiff demo</title>
+    <style>
+      body {
+        margin: 0;
+        font: 16px system-ui, sans-serif;
+        color: #0f172a;
+        background: #f8fafc;
+      }
+      main {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 32px 24px 64px;
+      }
+      h1 {
+        font-size: 28px;
+        margin: 0 0 8px;
+      }
+      p {
+        margin: 0 0 28px;
+        color: #475569;
+      }
+      h2 {
+        font-size: 14px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #64748b;
+        margin: 32px 0 12px;
+      }
+      .row {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+      figure {
+        margin: 0;
+      }
+      figcaption {
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+      .stage {
+        position: relative;
+        width: 640px;
+        height: 360px;
+        background: #e4e4ea;
+      }
+      button {
+        position: absolute;
+        top: 120px;
+        width: 180px;
+        height: 72px;
+        margin: 0;
+        padding: 0;
+        color: white;
+        font: 16px system-ui, sans-serif;
+        box-sizing: border-box;
+      }
+      .before {
+        left: 48px;
+        background: #2563eb;
+        border: 2px solid #1e3a8a;
+      }
+      .after {
+        left: 58px;
+        background: #16a34a;
+        border: 6px solid #14532d;
+      }
+      img {
+        display: block;
+        background: #e4e4ea;
+      }
+      .strip {
+        max-width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>@elemetry/visualdiff</h1>
+      <p>The button moves 10 pixels, changes color, and the border gets thicker. The images below were produced by the published package.</p>
+
+      <h2>HTML</h2>
+      <div class="row">
+        <figure>
+          <figcaption>Before</figcaption>
+          <div class="stage"><button class="before" type="button">Save</button></div>
+        </figure>
+        <figure>
+          <figcaption>After</figcaption>
+          <div class="stage"><button class="after" type="button">Save</button></div>
+        </figure>
+      </div>
+
+      <h2>Package output</h2>
+      <div class="row">
+        <figure>
+          <figcaption>Diff</figcaption>
+          <img src="out/diff.png" width="640" height="360" alt="Hue-shifted diff of the button" />
+        </figure>
+      </div>
+      <figure>
+        <figcaption>Before, after, and diff</figcaption>
+        <img class="strip" src="out/compare.gif" alt="Side-by-side before, after, and diff" />
+      </figure>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+.stage {
+  position: relative;
+  width: 640px;
+  height: 360px;
+  overflow: hidden;
+  background: #f4f1ea;
+  font-family: system-ui, sans-serif;
+}
+
+.quote {
+  position: absolute;
+  left: 320px;
+  top: 48px;
+  box-sizing: border-box;
+  width: 180px;
+  height: 120px;
+  margin: 0;
+  padding: 68px 16px 12px;
+  background: #c4b5fd;
+}
+
+.wash {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 80px;
+  background: linear-gradient(160deg, #ffedd5, #c4b5fd);
+}
+
+.quoteText {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: 14px;
+  line-height: 18px;
+  color: #44403c;
+}
