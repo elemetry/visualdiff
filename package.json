@@ -16,6 +16,7 @@
     "README.md"
   ],
   "sideEffects": false,
+  "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
