@@ -1,6 +1,6 @@
 {
   "name": "@elemetry/visualdiff",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Highlight visual changes between two images. Changed pixels keep their lightness and shift to one hue; everything else is dimmed.",
   "type": "module",
   "main": "./dist/index.js",
